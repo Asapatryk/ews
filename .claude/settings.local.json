@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:docs.google.com)",
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --turbopack --import-alias \"@/*\" --yes)",
+      "Bash(npx create-next-app@latest ews-init --typescript --tailwind --eslint --app --src-dir --turbopack --import-alias \"@/*\" --yes)",
+      "Bash(shopt -s dotglob)",
+      "Bash(mv * ..)",
+      "Bash(npm install *)",
+      "Bash(git init *)",
+      "Bash(git add *)"
+    ]
+  }
+}

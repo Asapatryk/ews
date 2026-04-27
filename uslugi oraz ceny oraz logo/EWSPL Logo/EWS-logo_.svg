@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Creator: CorelDRAW -->
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="400mm" height="400mm" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+viewBox="0 0 40000 40000"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ xmlns:xodm="http://www.corel.com/coreldraw/odm/2003">
+ <defs>
+  <style type="text/css">
+   <![CDATA[
+    .fil0 {fill:#00328C;fill-rule:nonzero}
+   ]]>
+  </style>
+ </defs>
+ <g id="Слой_x0020_1">
+  <metadata id="CorelCorpID_0Corel-Layer"/>
+  <g id="_99790848">
+   <g>
+    <path class="fil0" d="M17997.07 15504.27l0 9000 0 0c-1380.7,0 -2500,-1108.1 -2500,-2475.01l0 -6524.99 2500 0z"/>
+    <polygon class="fil0" points="18797.07,19004.27 18797.07,24504.27 21197.07,24504.27 21197.07,19004.27 "/>
+    <path class="fil0" d="M22097.07 15504.27l0 9000 0 0c1325.53,0 2400,-1108.1 2400,-2475.01l0 -6524.99 -2400 0z"/>
+   </g>
+   <g>
+    <path class="fil0" d="M34997.07 15504.27l-6445.17 0c-1411.01,0 -2554.83,1074.53 -2554.83,2400l9000 0 0 -2400z"/>
+    <path class="fil0" d="M34997.07 21204.27c0,-1325.47 -1108.12,-2400 -2475.03,-2400l-6524.97 0 0 0c0,1325.47 1108.07,2400 2474.98,2400l6525.02 0 0 0z"/>
+    <path class="fil0" d="M34997.07 22104.27l-9000 0 0 2400 6524.97 0c1366.91,0 2475.03,-1074.47 2475.03,-2400z"/>
+   </g>
+   <g>
+    <path class="fil0" d="M13997.07 18004.27l-9000 0 0 0c0,-1380.7 1108.1,-2500 2475.01,-2500l6524.99 0 0 2500z"/>
+    <polygon class="fil0" points="10497.07,18804.27 4997.07,18804.27 4997.07,21204.27 10497.07,21204.27 "/>
+    <path class="fil0" d="M13997.07 22104.27l-9000 0 0 0c0,1325.53 1108.1,2400 2475.01,2400l6524.99 0 0 -2400z"/>
+   </g>
+  </g>
+ </g>
+</svg>
